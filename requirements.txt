@@ -1,0 +1,12 @@
+# Python dependencies for the Mistral Vibe <-> MATLAB integration tooling.
+
+# OPTIONAL but recommended: a TOML *writer*. setup_vibe_matlab.py uses tomli-w
+# when present, else a small built-in writer -- so the bundle needs no pip at all.
+# (Reading TOML uses the stdlib `tomllib`, available on Python 3.11+.)
+tomli-w>=1.0
+
+# Python < 3.11 only: a TOML *reader* (3.11+ ships `tomllib` in the stdlib).
+tomli>=2.0; python_version < "3.11"
+
+# Test runner for tests/ (offline unit tests for the installer logic).
+pytest>=7.0

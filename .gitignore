@@ -1,0 +1,27 @@
+# Downloaded / generated toolkit payloads -- fetched at install time, NEVER committed
+# (MathWorks code + binaries; downloaded from their official upstream sources).
+bundled-toolkits/
+external-toolkits-latest/
+
+# Offline bundle build output (maintainer-only `make_bundle.py`)
+/vibe-matlab-setup/
+*.zip
+
+# Vibe runtime + config backups
+.vibe/
+*.bak
+*.bak.*
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.part
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

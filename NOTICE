@@ -1,0 +1,14 @@
+mistral-vibe-matlab-agentic-setup
+Copyright 2026 The MathWorks, Inc.
+
+This project automates configuring third-party software that it does NOT include
+or redistribute:
+
+- MATLAB, Simulink, and the MATLAB/Simulink Agentic Toolkit are products and
+  trademarks of The MathWorks, Inc.
+- Mistral, Vibe, and Devstral are trademarks of Mistral AI. This project is not a
+  Mistral product and is not endorsed by or affiliated with Mistral AI.
+
+The MATLAB MCP server binary and the MATLAB/Simulink Agentic Toolkit files are
+downloaded at install time from their official upstream sources. They are not
+bundled in this repository and remain subject to their own license terms.
